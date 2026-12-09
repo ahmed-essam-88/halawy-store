@@ -1,0 +1,206 @@
+[
+  {
+    "id": "konafa-tray",
+    "slug": "konafa-tray",
+    "en": {
+      "name": "Konafa tray (1kg)",
+      "desc": "Crisp konafa with cream and syrup, baked to order."
+    },
+    "ar": {
+      "name": "صينية كنافة (كيلو)",
+      "desc": "كنافة مقرمشة بالقشطة والشربات، تتخبز على الطلب."
+    },
+    "price": 420,
+    "category": "oriental",
+    "stock": 10,
+    "image": "/products/konafa-tray.svg",
+    "featured": true
+  },
+  {
+    "id": "basbousa-tray",
+    "slug": "basbousa-tray",
+    "en": {
+      "name": "Basbousa tray",
+      "desc": "Semolina, coconut and syrup, cut into squares."
+    },
+    "ar": {
+      "name": "صينية بسبوسة",
+      "desc": "سميد وجوز هند وشربات، مقطعة مربعات."
+    },
+    "price": 260,
+    "category": "oriental",
+    "stock": 14,
+    "image": "/products/basbousa-tray.svg",
+    "featured": true
+  },
+  {
+    "id": "baklava-mix",
+    "slug": "baklava-mix",
+    "en": {
+      "name": "Baklava mix (500g)",
+      "desc": "Pistachio and walnut layers, boxed."
+    },
+    "ar": {
+      "name": "بقلاوة مشكلة (٥٠٠ جم)",
+      "desc": "طبقات فستق وعين جمل في علبة."
+    },
+    "price": 380,
+    "category": "oriental",
+    "stock": 12,
+    "image": "/products/baklava-mix.svg",
+    "featured": false
+  },
+  {
+    "id": "maamoul",
+    "slug": "maamoul",
+    "en": {
+      "name": "Maamoul (12 pieces)",
+      "desc": "Date and walnut maamoul dusted with sugar."
+    },
+    "ar": {
+      "name": "معمول (١٢ قطعة)",
+      "desc": "معمول بالتمر وعين الجمل ومغطى بالسكر البودرة."
+    },
+    "price": 300,
+    "category": "oriental",
+    "stock": 16,
+    "image": "/products/maamoul.svg",
+    "featured": false
+  },
+  {
+    "id": "ghraybeh",
+    "slug": "ghraybeh",
+    "en": {
+      "name": "Ghraybeh (400g)",
+      "desc": "Short, buttery cookies that melt."
+    },
+    "ar": {
+      "name": "غريبة (٤٠٠ جم)",
+      "desc": "غريبة سادة بتسيح في البق."
+    },
+    "price": 220,
+    "category": "oriental",
+    "stock": 20,
+    "image": "/products/ghraybeh.svg",
+    "featured": false
+  },
+  {
+    "id": "chocolate-cake",
+    "slug": "chocolate-cake",
+    "en": {
+      "name": "Chocolate fudge cake",
+      "desc": "Two layers, dark fudge, serves eight."
+    },
+    "ar": {
+      "name": "تورتة شوكولاتة",
+      "desc": "طبقتين وشوكولاتة غامقة، تكفي تمانية."
+    },
+    "price": 520,
+    "category": "cakes",
+    "stock": 6,
+    "image": "/products/chocolate-cake.svg",
+    "featured": true
+  },
+  {
+    "id": "cheesecake",
+    "slug": "cheesecake",
+    "en": {
+      "name": "Plain cheesecake",
+      "desc": "Baked cheesecake with a thin biscuit base."
+    },
+    "ar": {
+      "name": "تشيز كيك سادة",
+      "desc": "تشيز كيك مخبوز بقاعدة بسكويت رقيقة."
+    },
+    "price": 480,
+    "category": "cakes",
+    "stock": 7,
+    "image": "/products/cheesecake.svg",
+    "featured": false
+  },
+  {
+    "id": "date-cake",
+    "slug": "date-cake",
+    "en": {
+      "name": "Date and walnut cake",
+      "desc": "Loaf cake, not too sweet, good with tea."
+    },
+    "ar": {
+      "name": "كيكة تمر وعين جمل",
+      "desc": "كيكة تمر بشكل رغيف، مش حلوة أوي، حلوة مع الشاي."
+    },
+    "price": 340,
+    "category": "cakes",
+    "stock": 9,
+    "image": "/products/date-cake.svg",
+    "featured": false
+  },
+  {
+    "id": "guest-box",
+    "slug": "guest-box",
+    "en": {
+      "name": "Guest box (24 pieces)",
+      "desc": "A mixed box for a small gathering."
+    },
+    "ar": {
+      "name": "بوكس ضيوف (٢٤ قطعة)",
+      "desc": "بوكس مشكل لتجمع صغير."
+    },
+    "price": 650,
+    "category": "boxes",
+    "stock": 8,
+    "image": "/products/guest-box.svg",
+    "featured": true
+  },
+  {
+    "id": "mini-box",
+    "slug": "mini-box",
+    "en": {
+      "name": "Mini box (9 pieces)",
+      "desc": "Nine pieces, wrapped and ready to give."
+    },
+    "ar": {
+      "name": "بوكس صغير (٩ قطع)",
+      "desc": "تسع قطع مغلفة وجاهزة للإهداء."
+    },
+    "price": 290,
+    "category": "boxes",
+    "stock": 15,
+    "image": "/products/mini-box.svg",
+    "featured": false
+  },
+  {
+    "id": "mint-tea",
+    "slug": "mint-tea",
+    "en": {
+      "name": "Fresh mint tea (1L)",
+      "desc": "Brewed mint tea, served cold or hot."
+    },
+    "ar": {
+      "name": "شاي نعناع فريش (لتر)",
+      "desc": "شاي نعناع معمول، سخن أو ساقع."
+    },
+    "price": 70,
+    "category": "drinks",
+    "stock": 30,
+    "image": "/products/mint-tea.svg",
+    "featured": false
+  },
+  {
+    "id": "coffee-flask",
+    "slug": "coffee-flask",
+    "en": {
+      "name": "Turkish coffee flask",
+      "desc": "Enough for six small cups."
+    },
+    "ar": {
+      "name": "ترمس قهوة تركي",
+      "desc": "يكفي ست فناجين صغيرة."
+    },
+    "price": 120,
+    "category": "drinks",
+    "stock": 18,
+    "image": "/products/coffee-flask.svg",
+    "featured": false
+  }
+]
