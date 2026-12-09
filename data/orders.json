@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "id": "HW-9BA6T31",
+    "createdAt": "2026-12-09T15:02:08.981Z",
+    "customer": {
+      "name": "TEST ORDER - delete me",
+      "phone": "01000000000",
+      "address": "test",
+      "city": "Alexandria",
+      "note": "check"
+    },
+    "items": [
+      {
+        "slug": "konafa-tray",
+        "name": "Konafa tray (1kg)",
+        "price": 420,
+        "qty": 1
+      }
+    ],
+    "total": 420,
+    "reference": "TEST-REF-HW",
+    "method": "manual-transfer",
+    "status": "pending"
+  }
+]
